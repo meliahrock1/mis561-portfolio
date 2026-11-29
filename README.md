@@ -25,10 +25,19 @@ I’m a master’s student in Management Information Systems at the University o
 
 ---
 
+### Review discount policy for accounts averaging 20% or more
 
+**Client:** Southwest Office Solutions · **For:** Marcus, account strategy decision maker
 
+**Decision:** Which accounts should Southwest prioritize when reviewing its discount policy?
 
+**Recommendation:** Start with accounts receiving average discounts of **20% or more**. Together, these accounts generated a **$67,756 net loss**. Review their individual net contributions to identify where a discount adjustment would have the greatest impact.
 
+**Built with:** Excel and Tableau
+
+[View the account profitability and discount policy dashboard on Tableau Public →](https://public.tableau.com/app/profile/meliah5148/viz/AdvancinginExcelPt_2/AccountPortfolioDashboard)
+
+---
 
 
 
@@ -39,7 +48,7 @@ I’m a master’s student in Management Information Systems at the University o
 # mis561-portfolio
 Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, Power BI through DataCamp, Adobe Express, and various AI tools. 
 
-**Account Profitability and Service Tiers:** Analyze customer profitability to determine how Southwest Office Solutions should adjust its account strategy, with a focus on the relationship between discounting and net contribution (https://public.tableau.com/views/AdvancinginExcelPt_2/AppliedChart-DiscountPolicy?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link). If I were doing this again, I would investigate the individual accounts receiving 20% or higher discounts to better understand what is driving their lower profitability. 
+
 
 **Certification - Introduction to Power BI:** MIS 561, 9/26/2026 (https://public.tableau.com/views/PowerBITrainingCertifications_17903843295320/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
