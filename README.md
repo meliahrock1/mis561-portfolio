@@ -91,40 +91,107 @@ I use AI to get a second opinion on my dashboards, especially on whether a reade
 
 [View my AI Fluency certificate and examples of my work with AI →](./ai/)
 
+---
 
+## Course Log
 
+<details>
+<summary><strong>View project reflections, training notes, and AI disclosures</strong></summary>
 
+### Initial E-Commerce Profitability Analysis
 
+I used Excel and Tableau to compare profitability across product subcategories for Southwest Office Solutions. Tables had the largest loss at **$16,937.44**, which made it my first choice for a margin-recovery plan.
 
+**What I’d explore next:** I’d investigate a second subcategory to see whether its profitability warrants attention once the largest loss has been addressed.
 
+[View the e-commerce profitability dashboard →](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_1_17890794297580/ExplanatoryDash)
 
+### Account Profitability and Service Tiers
 
+I analyzed the relationship between discounting and net contribution to understand how Southwest Office Solutions should adjust its account strategy. Accounts receiving average discounts of **20% or more** generated a combined **$67,756 net loss**.
 
+**What I’d explore next:** I’d look at individual accounts in that group to see which ones contributed most to the loss before recommending a change to the discount policy.
 
+[View the account profitability dashboard →](https://public.tableau.com/views/AdvancinginExcelPt_2/AppliedChart-DiscountPolicy)
 
-# mis561-portfolio
-Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, Power BI through DataCamp, Adobe Express, and various AI tools. 
+### September 26, 2026 · Introduction to Power BI
 
-**Certification - Introduction to Power BI:** MIS 561, 9/26/2026 (https://public.tableau.com/views/PowerBITrainingCertifications_17903843295320/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+In an earlier assignment, I used Text to Columns in Excel to separate fields before bringing the data into Tableau. In Power Query, I can perform those transformations and use **Applied Steps** to see exactly what changed. When the data updates, I can apply the same steps again.
 
-In the course's previous Excel work, I had to manually clean and transform data before I could begin my analysis and visualizations. For example, in a previous assignment, we had to use Text to Columns in Excel to separate fields and then use Tableau to visualize the data. In Power BI, I can complete those transformations directly in Power Query, while the Applied Steps automatically keep a record of each change made to the data. For a dataset that needs to be updated or analyzed repeatedly, I would choose Power BI because those transformations become part of a repeatable process instead of something I would need to recreate manually in Excel. I would still use Excel for smaller or one-time analysis, but Power BI makes more sense when I expect the underlying data to change over time. 
+**What I took away:** I’d still use Excel for a small, one-time analysis. For a recurring report, I’d use Power Query so I could refresh the data without manually rebuilding each transformation.
 
-**Certification - Introduction to DAX in Power BI:** MIS 561, 9/28/2026 (https://public.tableau.com/views/PowerBITrainingCertifications_17903843295320/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View my Power BI training story →](https://public.tableau.com/views/PowerBITrainingCertifications_17903843295320/PowerBIStory)
 
-In my first analysis, I used an Excel pivot table to manually summarize the average three-year growth rate for each industry after joining and formatting the underlying data. In Power BI, I would create the average three-year growth rate as a measure because it can automatically recalculate based on the industry or other filters selected in the report. This would be especially useful as the dataset changes because I would not have to rebuild the pivot table or create separate summaries for different views of the data. Instead, the business user could interact with the report and answer different questions using the same measure without needing me to create a new analysis each time.
+### September 28, 2026 · Introduction to DAX in Power BI
 
-**Certification - Data Visualization in Power BI:** MIS 561, 10/6/2026 (https://public.tableau.com/views/PowerBITrainingCertifications_17903843295320/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+In an earlier Excel analysis, I used a pivot table to summarize the average three-year growth rate for each industry. In Power BI, I could define that calculation as a **DAX measure**. A reader could then filter the report by industry and see the growth rate recalculate for their selection.
 
-Sarah, through my work analyzing Southwest’s profitability and account performance, and by completing Power BI training, I have developed a stronger understanding of how to turn data into actionable information to support business decisions. In Flex 3, I identified Tables as the largest losing subcategory, with a total loss of $16,937.44. Using Power BI’s conditional formatting, I could rebuild this analysis to automatically highlight unprofitable subcategories as the data changes, helping Anita identify which products need attention without manually reviewing each result. 
+**What I took away:** One measure could answer several follow-up questions without requiring me to build a separate summary for each industry.
 
-In Flex 4, I found that accounts receiving average discounts of 20% or more generated a combined net loss of $67,756. By creating DAX measures for net contribution and profitability, Marcus could filter results by customer segment or service tier and evaluate whether these patterns hold across different account groups. 
+[View my Power BI training story →](https://public.tableau.com/views/PowerBITrainingCertifications_17903843295320/PowerBIStory)
 
-I would continue using Excel for smaller calculations and initial data exploration, Tableau for presenting focused findings to executives, and Power BI for recurring reports that require updated calculations and interactive analysis. While I understand the fundamentals of Power BI, I still need more experience working with real business datasets and publishing reports through Power BI. I would build on these skills by developing and maintaining a report using regularly updated data.
+### October 6, 2026 · Data Visualization in Power BI
 
+I revisited two Southwest Office Solutions decisions to explain how I would apply my Power BI training.
 
-**AI Use Disclosure:** OpenAI ChatGPT (GPT-6), November 2026 — assisted with slide structure, wording, design feedback, assignment rubric review, and identification and refinement of the executive objection addressed on Slide 7.
+- **Product profitability:** Tables lost **$16,937.44**. I could use conditional formatting to highlight unprofitable subcategories as the data changes, helping Anita see which products need attention.
+- **Account strategy:** Accounts receiving average discounts of **20% or more** generated a combined **$67,756 net loss**. With DAX measures for net contribution and profitability, Marcus could filter by customer segment or service tier to see whether the pattern holds across groups.
 
-OpenAI. (2026). *ChatGPT* (GPT-6) [Large language model]. https://chatgpt.com/
+**What I took away:** I’d use Excel for initial exploration, Tableau to present a focused recommendation, and Power BI for a recurring report with interactive calculations. My next step would be to build and maintain a Power BI report with regularly updated business data.
+
+[View my Power BI training story →](https://public.tableau.com/views/PowerBITrainingCertifications_17903843295320/PowerBIStory)
+
+### Card Portfolio Review · Contactless Readiness
+
+I reviewed Bear Down Bank’s non-contactless cards to determine which ones to replace early. Based on the expiration windows, I recommended replacing **211 cards for $1,688** and leaving the remaining **1,482 cards** on their normal replacement schedule.
+
+**What I’d explore next:** I’d incorporate card usage data to see which customers rely most heavily on their non-contactless cards. That would let me consider customer impact alongside replacement timing and cost.
+
+[View the card portfolio dashboard →](https://public.tableau.com/views/AdvancinginExcelandTableauP3/ExploratoryDash)
+
+### Credit Growth Analysis · Wildcat Rewards Offer
+
+I analyzed Bear Down Bank’s customer and credit card data to identify which eligible customer segment to prioritize for the Wildcat Rewards pilot mailing. I compared eligibility rates, customer concentration, and growth potential across segments.
+
+**What I’d explore next:** I’d examine acceptance rates and spending following previous offers. That would help me estimate which eligible customers are most likely to respond and what the offer might be worth over time.
+
+[View the Wildcat Rewards dashboard →](https://public.tableau.com/views/AdvancinginExcelandTableauP4/ExploratoryDashboard)
+
+### October 29, 2026 · Data Storytelling with Adobe Express
+
+I created a one-page executive brief for Renee Castillo, Director of Card Operations at Bear Down Bank. The brief put the decision up front: replace **211 non-contactless cards for $1,688** and let the other **1,482 cards** follow their normal replacement cycle.
+
+**Design choice:** I used a horizontal bar chart to compare expiration windows and highlighted the 211-card batch. I removed the dashboard navigation and waterfall chart so Renee could find the batch size and cost at a glance.
+
+[View the executive brief (PDF)](./adobe/rock-data-storytelling.pdf) · [Open in Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:fd6365e8-9f56-57dc-9597-a4c57a834b39?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+
+**AI use disclosure:** On October 29, 2026, I used OpenAI’s ChatGPT (GPT-6) to develop my consulting firm’s brand identity, refine the brief’s layout and visual hierarchy, and help draft my design justification. I took the figures and recommendation from my Tableau analysis and created the final visual in Adobe Express.
+
+### November 9, 2026 · Product Pitch with Generative AI in Adobe Express
+
+I developed a pitch asking Renee Castillo to approve a **six-week planning engagement**. The proposed work would validate the 211-card replacement opportunity and give Bear Down Bank a repeatable process for deciding which cards to replace early.
+
+**Toughest objection:** “Why hire consultants for a $1,688 replacement batch?” On slide 7, I explained how the bank could use the same prioritization process for future batches. That was the business case for the engagement.
+
+**Training completed:** November 6, 2026.
+
+[View the pitch deck (PDF)](./adobe/rock-product-pitch.pdf) · [Open in Adobe Express](https://new.express.adobe.com/id/urn:aaid:sc:US:09b12328-ecf8-4097-8586-ea3acc39b4d3?acc=other&accept=true&invite=true&promoid=Z2G1FQKR&mv=other)
+
+**AI use disclosure:** In November 2026, I used OpenAI’s ChatGPT (GPT-6) to help organize the slides, refine the wording, review the design against the rubric, and develop the executive objection addressed on slide 7.
+
+### November 21, 2026 · Brand Standard Application in Tableau
+
+I rebranded a public IMDb dashboard and built a brief for Alicia Grant, Manager of Advertiser Partnerships. The brief asked whether G, PG, and PG-13 movies draw enough engagement compared with R-rated movies to justify their own advertising package.
+
+**What I’d change:** I’d set both charts to the same **0–100% scale** so Alicia could compare the bar lengths as easily as the percentage labels.
+
+[View the IMDb advertiser partnerships dashboard →](https://public.tableau.com/views/DataPlusMovies2000-2023_17953002117930/DataMoviesIMDBDashboard)
+
+**AI use disclosure:** On November 21, 2026, I used ChatGPT to help choose the advertiser partnerships brief, group movies by U.S. certificate, interpret vote share and title share, and draft my design justification.
+
+**AI reference for the Adobe projects:** OpenAI. (2026). *ChatGPT* (GPT-6) [Large language model]. [https://chatgpt.com/](https://chatgpt.com/)
+
+</details>
 
 
 
