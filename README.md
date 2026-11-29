@@ -62,6 +62,40 @@ I’m a master’s student in Management Information Systems at the University o
 | [Card Modernization Consulting Pitch (PDF)](https://github.com/meliahrock1/mis561-portfolio/blob/main/adobe/rock-product-pitch.pdf) · [Adobe Express](https://new.express.adobe.com/id/urn:aaid:sc:US:09b12328-ecf8-4097-8586-ea3acc39b4d3?accept=true&invite=true&promoid=Z2G1FQKR&mv=other) | Pitched a six-week engagement to validate the replacement opportunity and give Bear Down Bank a repeatable way to prioritize future batches. |
 
 ---
+## Training and Credentials
+
+### Microsoft Power BI · DataCamp
+
+| Course | Skill developed |
+| --- | --- |
+| Introduction to Power BI | Used Power Query to clean and transform data so the same steps can be applied when a dataset is updated. |
+| Introduction to DAX in Power BI | Created measures that recalculate as a reader filters a report by industry or customer segment. |
+| Data Visualization in Power BI | Used conditional formatting to draw attention to results that need investigation, such as unprofitable product groups. |
+
+[View Power BI certificates](./powerbi/) · [Explore my Power BI training story on Tableau Public](https://public.tableau.com/views/PowerBITrainingCertifications_17903843295320/PowerBIStory)
+
+### Adobe Express
+
+| Training | Skill developed |
+| --- | --- |
+| Data Storytelling with Adobe Express | Designed a one-page executive brief that makes the recommended card replacement batch and its cost easy to identify. |
+| Product Pitch with Generative AI in Adobe Express | Built a consulting pitch that addresses a director’s budget concerns and explains the value of a repeatable replacement policy. |
+
+[View Adobe Express training materials and work samples](./adobe/)
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
 
 # mis561-portfolio
 Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, Power BI through DataCamp, Adobe Express, and various AI tools. 
