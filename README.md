@@ -58,14 +58,10 @@ I’m a master’s student in Management Information Systems at the University o
 | --- | --- |
 | [Wildcat Rewards Pilot Mailing](https://public.tableau.com/views/AdvancinginExcelandTableauP4/ExploratoryDashboard) | Compared eligibility rates, customer concentration, and growth potential to identify which customer segment Bear Down Bank should prioritize for its pilot mailing. |
 | [IMDb Advertiser Partnerships Brief](https://public.tableau.com/views/DataPlusMovies2000-2023_17953002117930/DataMoviesIMDBDashboard) | Compared audience engagement for G, PG, and PG-13 films with R-rated films to evaluate whether IMDb should offer a separate advertising package. |
-| [Card Replacement Executive Brief · PDF](adobe/rock-data-storytelling.pdf) | Designed a one-page Adobe Express infographic showing the Director of Card Operations which 211 cards to replace early and what the $1,688 batch would cost. |
-| [Card Modernization Consulting Pitch · PDF](adobe/rock-product-pitch.pdf) | Pitched a six-week engagement to validate the replacement opportunity and give Bear Down Bank a repeatable way to prioritize future batches. |
+| [Card Replacement Executive Brief (PDF)](https://github.com/meliahrock1/mis561-portfolio/blob/main/adobe/rock-data-storytelling.pdf) · [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:fd6365e8-9f56-57dc-9597-a4c57a834b39?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other) | Designed a one-page Adobe Express infographic showing the Director of Card Operations which 211 cards to replace early and what the $1,688 batch would cost. |
+| [Card Modernization Consulting Pitch (PDF)](https://github.com/meliahrock1/mis561-portfolio/blob/main/adobe/rock-product-pitch.pdf) · [Adobe Express](https://new.express.adobe.com/id/urn:aaid:sc:US:09b12328-ecf8-4097-8586-ea3acc39b4d3?accept=true&invite=true&promoid=Z2G1FQKR&mv=other) | Pitched a six-week engagement to validate the replacement opportunity and give Bear Down Bank a repeatable way to prioritize future batches. |
 
 ---
-
-
-
-
 
 # mis561-portfolio
 Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, Power BI through DataCamp, Adobe Express, and various AI tools. 
@@ -87,41 +83,9 @@ In Flex 4, I found that accounts receiving average discounts of 20% or more gene
 I would continue using Excel for smaller calculations and initial data exploration, Tableau for presenting focused findings to executives, and Power BI for recurring reports that require updated calculations and interactive analysis. While I understand the fundamentals of Power BI, I still need more experience working with real business datasets and publishing reports through Power BI. I would build on these skills by developing and maintaining a report using regularly updated data.
 
 
-
-
-
-**Oct 29, 2026 · Data Storytelling with Adobe Express**
-Work sample for Renee Castillo, Director of Card Operations at Bear Down Bank: prioritize early replacement of 211 non-contactless cards for $1,688, while letting the remaining 1,482 cards follow their normal replacement cycle. 
-
-[Work sample (PDF)](https://github.com/meliahrock1/mis561-portfolio/blob/main/adobe/rock-data-storytelling.pdf) · [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:fd6365e8-9f56-57dc-9597-a4c57a834b39?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
-Design choice: I used a horizontal bar chart to compare card expiration windows, highlighting the 211 cards that should be replaced early rather than making the executive interpret a more detailed Tableau dashboard. I removed the original dashboard's navigation buttons and unnecessary chart formatting (waterfall chart), allowing the replacement cost and recommended batch size to stand out as the two most important figures. 
-
-Training completed: Oct 29, 2026
-
-**AI Use Disclosure:** I used OpenAI's ChatGPT (GPT-6) on October 29, 2026, to develop my consulting firm's brand identity, refine the layout and visual hierarchy of my Adobe Express executive brief, and assist with writing my design justification. I based all figures and recommendations on my previous Tableau analysis and created the final visual in Adobe Express.
-
-OpenAI. (2026). *ChatGPT* (GPT-6) [Large language model]. https://chatgpt.com/
-
-**Nov 9, 2026 · Product Pitch with Generative AI in Adobe Express**
-Pitch to Renee Castillo, Director of Card Operations at Bear Down Bank, requesting approval for a six-week planning engagement to validate the proposed 211-card early replacement opportunity and develop a cost-conscious modernization roadmap.
-
-[Pitch deck (PDF)](https://github.com/meliahrock1/mis561-portfolio/blob/main/adobe/rock-product-pitch.pdf) · [Adobe Express](https://new.express.adobe.com/id/urn:aaid:sc:US:09b12328-ecf8-4097-8586-ea3acc39b4d3?accept=true&invite=true&promoid=Z2G1FQKR&mv=other)
-
-Toughest objection: "Why hire consultants for a $1,688 replacement batch?" Slide 7 addresses this by explaining that the engagement is about more than replacing 211 cards. The goal is to create a repeatable prioritization framework that Bear Down Bank can use to evaluate future replacement decisions, rather than making a one-time recommendation.
-
-Training completed: Nov 6, 2026
-
 **AI Use Disclosure:** OpenAI ChatGPT (GPT-6), November 2026 — assisted with slide structure, wording, design feedback, assignment rubric review, and identification and refinement of the executive objection addressed on Slide 7.
 
 OpenAI. (2026). *ChatGPT* (GPT-6) [Large language model]. https://chatgpt.com/
 
-**November 21, 2026 · Brand Standard Application in Tableau**
 
-Rebranded a public IMDb movie dashboard, then built a brief for Alicia Grant, Manager of Advertiser Partnerships, to answer one question: Do G, PG, and PG-13 movies draw enough engagement compared with R-rated movies to justify their own ad package?
-
-[Tableau workbook](https://public.tableau.com/views/DataPlusMovies2000-2023_17953002117930/DataMoviesIMDBDashboard)
-
-One thing I’d change: I’d set both charts to the same 0–100% scale so readers could compare the bars across charts as easily as they can compare the percentages.
-
-**AI Use Disclosure:** ChatGPT helped me choose the advertiser partnerships brief, group movies by US certificate, interpret the vote and title shares, and draft the design justification, Nov 21, 2026.
 
