@@ -81,7 +81,7 @@ I’m a master’s student in Management Information Systems at the University o
 | Data Storytelling with Adobe Express | Designed a one-page executive brief that makes the recommended card replacement batch and its cost easy to identify. |
 | Product Pitch with Generative AI in Adobe Express | Built a consulting pitch that addresses a director’s budget concerns and explains the value of a repeatable replacement policy. |
 
-[View Adobe Express training materials and work samples](./adobe/)
+[View Adobe Express training materials and work samples](https://github.com/meliahrock1/mis561-portfolio/tree/main/adobe)
 
 ---
 
@@ -89,7 +89,7 @@ I’m a master’s student in Management Information Systems at the University o
 
 I use AI to get a second opinion on my dashboards, especially on whether a reader can spot the recommendation quickly. For my Bear Down Bank brief, I used ChatGPT to refine the visual layout and based the recommended batch of 211 cards and its $1,688 cost on my Tableau analysis. I check figures against my own work and make the final call on which design suggestions to use.
 
-[View my AI Fluency certificate and examples of my work with AI →](./ai/)
+[View my AI Fluency certificate and examples of my work with AI →](https://github.com/meliahrock1/mis561-portfolio/tree/main/ai)
 
 ---
 
