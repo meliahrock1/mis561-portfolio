@@ -52,6 +52,17 @@ I’m a master’s student in Management Information Systems at the University o
 
 ---
 
+## More Work
+
+| Project | Business question or deliverable |
+| --- | --- |
+| [Wildcat Rewards Pilot Mailing](https://public.tableau.com/views/AdvancinginExcelandTableauP4/ExploratoryDashboard) | Compared eligibility rates, customer concentration, and growth potential to identify which customer segment Bear Down Bank should prioritize for its pilot mailing. |
+| [IMDb Advertiser Partnerships Brief](https://public.tableau.com/views/DataPlusMovies2000-2023_17953002117930/DataMoviesIMDBDashboard) | Compared audience engagement for G, PG, and PG-13 films with R-rated films to evaluate whether IMDb should offer a separate advertising package. |
+| [Card Replacement Executive Brief · PDF](adobe/rock-data-storytelling.pdf) | Designed a one-page Adobe Express infographic showing the Director of Card Operations which 211 cards to replace early and what the $1,688 batch would cost. |
+| [Card Modernization Consulting Pitch · PDF](adobe/rock-product-pitch.pdf) | Pitched a six-week engagement to validate the replacement opportunity and give Bear Down Bank a repeatable way to prioritize future batches. |
+
+---
+
 
 
 
@@ -77,7 +88,7 @@ I would continue using Excel for smaller calculations and initial data explorati
 
 
 
-**Credit Growth Analysis - Wildcat Rewards Offer:** Analyze Bear Down Bank's customer and credit card data to determine which eligible customer segment should be prioritized for the Wildcat Rewards pilot mailing based on eligibility rates, customer concentration, and growth potential ([Tableau Dashboard](https://public.tableau.com/views/AdvancinginExcelandTableauP4/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)). If I were doing this again, I would incorporate historical credit card offer acceptance and spending data to better predict which eligible customers are most likely to respond and generate long-term value for the bank.
+
 
 **Oct 29, 2026 · Data Storytelling with Adobe Express**
 Work sample for Renee Castillo, Director of Card Operations at Bear Down Bank: prioritize early replacement of 211 non-contactless cards for $1,688, while letting the remaining 1,482 cards follow their normal replacement cycle. 
