@@ -72,7 +72,7 @@ I’m a master’s student in Management Information Systems at the University o
 | Introduction to DAX in Power BI | Created measures that recalculate as a reader filters a report by industry or customer segment. |
 | Data Visualization in Power BI | Used conditional formatting to draw attention to results that need investigation, such as unprofitable product groups. |
 
-[View Power BI certificates](./powerbi/) · [Explore my Power BI training story on Tableau Public](https://public.tableau.com/views/PowerBITrainingCertifications_17903843295320/PowerBIStory)
+[View Power BI certificates](https://github.com/meliahrock1/mis561-portfolio/tree/main/powerbi) · [Explore my Power BI training story on Tableau Public](https://public.tableau.com/views/PowerBITrainingCertifications_17903843295320/PowerBIStory)
 
 ### Adobe Express
 
