@@ -1,3 +1,27 @@
+# Meliah Rock
+
+**Business Analytics Portfolio** · University of Arizona
+
+## About Me
+
+I’m a master’s student in Management Information Systems at the University of Arizona, pursuing a business analyst role. I use Excel and Tableau to help managers make decisions, like which product needs a margin-recovery plan or which cards a bank should replace first.
+
+[Tableau Public](https://public.tableau.com/app/profile/meliah5148/vizzes) · [LinkedIn](www.linkedin.com/in/meliah-rock)
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
 # mis561-portfolio
 Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, Power BI through DataCamp, Adobe Express, and various AI tools. 
 
