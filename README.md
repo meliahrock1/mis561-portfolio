@@ -38,8 +38,18 @@ I’m a master’s student in Management Information Systems at the University o
 [View the account profitability and discount policy dashboard on Tableau Public →](https://public.tableau.com/app/profile/meliah5148/viz/AdvancinginExcelPt_2/AccountPortfolioDashboard)
 
 ---
+### Replace 211 non-contactless cards early for $1,688
 
+**Client:** Bear Down Bank · **For:** Renee Castillo, Director of Card Operations
 
+**Decision:** Which batch of non-contactless cards should the bank replace using its remaining year-end budget?
+
+**Recommendation:** Approve **$1,688** to replace the **211 cards** identified in the expiration-window analysis. Keep the remaining 1,482 cards on their normal replacement schedule.
+
+**Built with:** Excel and Tableau
+
+[View the card portfolio dashboard on Tableau Public →](https://public.tableau.com/app/profile/meliah5148/viz/AdvancinginExcelandTableauP3/ExploratoryDash)
+---
 
 
 
@@ -47,8 +57,6 @@ I’m a master’s student in Management Information Systems at the University o
 
 # mis561-portfolio
 Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, Power BI through DataCamp, Adobe Express, and various AI tools. 
-
-
 
 **Certification - Introduction to Power BI:** MIS 561, 9/26/2026 (https://public.tableau.com/views/PowerBITrainingCertifications_17903843295320/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
@@ -66,7 +74,7 @@ In Flex 4, I found that accounts receiving average discounts of 20% or more gene
 
 I would continue using Excel for smaller calculations and initial data exploration, Tableau for presenting focused findings to executives, and Power BI for recurring reports that require updated calculations and interactive analysis. While I understand the fundamentals of Power BI, I still need more experience working with real business datasets and publishing reports through Power BI. I would build on these skills by developing and maintaining a report using regularly updated data.
 
-**Card Portfolio Review - Contactless Readiness:** Analyze Bear Down Bank's card portfolio to determine which non-contactless cards should be prioritized for early replacement while minimizing unnecessary costs ([Tableau Dashboard](https://public.tableau.com/views/AdvancinginExcelandTableauP3/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)). If I were doing this again, I would incorporate card usage data to identify which customers rely most heavily on non-contactless cards and better prioritize replacements based on customer impact.
+
 
 **Credit Growth Analysis - Wildcat Rewards Offer:** Analyze Bear Down Bank's customer and credit card data to determine which eligible customer segment should be prioritized for the Wildcat Rewards pilot mailing based on eligibility rates, customer concentration, and growth potential ([Tableau Dashboard](https://public.tableau.com/views/AdvancinginExcelandTableauP4/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)). If I were doing this again, I would incorporate historical credit card offer acceptance and spending data to better predict which eligible customers are most likely to respond and generate long-term value for the bank.
 
